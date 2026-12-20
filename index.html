@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>معهد تدريبي</title>
+  <meta name="claude:search" content="Arabic right-to-left landing page for a training institute. Visitors browse three course cards with duration and price, read two sample trainee testimonials, and contact the institute on WhatsApp. Calm off-white design with navy and gold accents and thin borders.">
+
+  <meta name="description" content="دورات تدريبية عملية قصيرة بمجموعات صغيرة.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" data-field="name">معهد تدريبي</a>
+      <nav class="nav" aria-label="التنقل الرئيسي">
+        <a href="#courses" class="nav-link">الدورات</a>
+        <a href="#" class="btn btn-outline btn-sm js-whatsapp" target="_blank" rel="noopener noreferrer">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow reveal" data-field="name"></p>
+        <h1 class="hero-title reveal" data-field="tagline"></h1>
+        <p class="hero-text reveal" data-field="about"></p>
+        <div class="hero-actions reveal">
+          <a href="#courses" class="btn btn-primary">تصفح الدورات</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">الدورات التدريبية</h2>
+          <p class="section-sub">دورات قصيرة ومركّزة، بمحتوى تطبيقي من أول يوم.</p>
+        </div>
+        <div class="grid courses-grid" id="courses-list"></div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">آراء المتدربين</h2>
+          <p class="section-sub">نماذج توضيحية — استبدلها بآراء متدربيك الفعلية من ملف data.js.</p>
+        </div>
+        <div class="grid testimonials-grid" id="testimonials-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand" data-field="name"></p>
+        <p class="footer-note">لديك سؤال عن الدورات؟ راسلنا مباشرة.</p>
+      </div>
+      <a href="#" class="btn btn-accent js-whatsapp" target="_blank" rel="noopener noreferrer">تواصل عبر واتساب</a>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> <span data-field="name"></span>. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
